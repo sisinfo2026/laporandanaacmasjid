@@ -120,13 +120,13 @@ ul { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap
     <div class="stats">
       <div class="stat"><span>Pengeluaran (ditalangi)</span><span class="num" id="tot-keluar">Rp0</span></div>
       <div class="stat"><span>Talangan belum tertutup</span><span class="num" id="tot-belum">Rp0</span></div>
-      <div class="stat"><span>Target dana</span><span class="num" id="target">Rp31.737.000</span></div>
+      <div class="stat"><span>Target dana</span><span class="num" id="target">Rp34.125.000</span></div>
     </div>
     <div>
       <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bar"><i id="bar-fill" style="width:0%"></i></div>
       <div class="bar-meta" style="margin-top:8px">
         <span id="pct">0% dari target</span>
-        <span class="num" id="kurang">Kekurangan Rp31.737.000</span>
+        <span class="num" id="kurang">Kekurangan Rp34.125.000</span>
       </div>
     </div>
     <div class="talangan">
@@ -185,7 +185,7 @@ ul { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap
       <table>
         <thead><tr><th>Uraian</th><th class="r">Volume</th><th class="r">Anggaran</th><th class="r">Realisasi</th></tr></thead>
         <tbody id="rab-body"></tbody>
-        <tfoot><tr><td colspan="2">Total</td><td class="r" id="rab-total">Rp31.737.000</td><td class="r" id="rab-real">Rp0</td></tr></tfoot>
+        <tfoot><tr><td colspan="2">Total</td><td class="r" id="rab-total">Rp34.125.000</td><td class="r" id="rab-real">Rp0</td></tr></tfoot>
       </table>
     </div>
     <p class="sub" id="real-note"></p>
@@ -229,9 +229,8 @@ ul { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap
     <ul>
       <li>Laporan ini bersifat sementara dan akan diperbarui seiring masuknya infaq dan realisasi pengadaan.</li>
       <li>Pengadaan 2 unit AC (Rp14.440.000) dan material instalasi (Rp1.272.000) pada 20 November 2026, servis semua AC pondok (Rp2.700.000), dan pemasangan 2 unit AC termasuk material (Rp2.375.000) sudah dikerjakan dan dibayar dengan talangan dari dana simpanan untuk pembangunan pondok, total Rp20.787.000. Dana tersebut akan dikembalikan dari infaq yang terkumpul dan dicatat terpisah.</li>
-      <li>Cadangan Rp1.000.000 adalah sekitar 10% dari kebutuhan yang belum terlaksana. Harga kipas angin dan alat pencuci AC merupakan estimasi dan akan dikonfirmasi melalui penawaran resmi dealer atau distributor. Apabila penawaran berbeda, target dana disesuaikan.</li>
-      <li>Anggaran belum termasuk pembongkaran AC lama, perubahan instalasi listrik, pemasangan kipas angin, dan pekerjaan di luar pemasangan standar.</li>
-      <li>Jika dana melebihi kebutuhan, kelebihannya dipakai untuk kebutuhan sarana pondok lainnya dan dilaporkan kepada donatur.</li>
+      <li>Cadangan Rp3.388.000 disediakan untuk biaya tak terduga, antara lain pemasangan kipas angin, pembongkaran AC lama, dan perubahan instalasi listrik apabila diperlukan. Harga kipas angin dan alat pencuci AC merupakan estimasi dan akan dikonfirmasi melalui penawaran resmi dealer atau distributor.</li>
+            <li>Kelebihan dana di akhir program, setelah seluruh kebutuhan dan pengembalian dana talangan terpenuhi, akan dilaporkan kepada donatur dan digunakan untuk kebutuhan sarana dan prasarana (sarpras) pondok lainnya.</li>
     </ul>
   </section>
 
@@ -240,7 +239,7 @@ ul { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap
 
 <script>
 /* Catatan kas: tambahkan baris ke daftar di bawah, lalu unggah ulang ke Netlify. */
-var TARGET = 31737000;
+var TARGET = 34125000;
 var AS_OF = "23 November 2026";
 // { tanggal: "7 Nov 2026", donatur: "Hamba Allah", jumlah: 500000 }
 var DANA_MASUK = [
@@ -265,7 +264,7 @@ var RAB = [
   { uraian: "Alat pencuci AC", volume: "1 unit", anggaran: 1550000, real: null, ketKosong: "Belum dibeli" },
   { uraian: "Kipas angin KDK ceiling fan", volume: "4 unit", anggaran: 2960000, real: null, ketKosong: "Belum dibeli" },
   { uraian: "Kipas angin KDK wall fan", volume: "8 unit", anggaran: 5440000, real: null, ketKosong: "Belum dibeli" },
-  { uraian: "Cadangan biaya tak terduga (sekitar 10%)", volume: "1 paket", anggaran: 1000000, real: null, ketKosong: "-" }
+  { uraian: "Cadangan biaya tak terduga", volume: "1 paket", anggaran: 3388000, real: null, ketKosong: "-" }
 ];
 
 function rp(n) { return "Rp" + Math.round(n).toLocaleString("id-ID"); }
