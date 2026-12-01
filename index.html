@@ -90,6 +90,7 @@ tfoot td { font-weight: 600; border-bottom: 0; }
 .acc-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; }
 .acc-row span:first-child { color: var(--muted); }
 .acc-no { font-family: var(--font-display); font-size: 1.375rem; font-weight: 700; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; }
+.acc-sep { border-top: 1px solid var(--line); padding-top: 10px; }
 button { font: inherit; font-weight: 600; color: var(--surface); background: var(--accent); border: 0; border-radius: 8px; padding: 8px 16px; cursor: pointer; align-self: flex-start; }
 button:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
 ul { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 6px; }
@@ -108,7 +109,7 @@ ul { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap
   <header>
     <span class="eyebrow">Yayasan Dzu Nuuroin · Laporan Penggalangan Dana</span>
     <h1>Peremajaan AC dan Kipas Angin Pondok</h1>
-    <p class="sub">Pengadaan 2 unit AC Panasonic 2 PK untuk Masjid Pondok Lantai 1 dan 2, serta 12 unit kipas angin KDK untuk masjid, kelas, kantor, ruang takhosus, dan banat. Laporan sementara per <span id="asof">23 November 2026</span>.</p>
+    <p class="sub">Servis semua AC pondok, pemasangan 2 unit AC Panasonic 2 PK untuk Masjid Pondok Lantai 1 dan 2, pembelian alat pencuci AC, serta pengadaan 12 unit kipas angin KDK untuk masjid, kelas, kantor, ruang takhosus, dan banat. Laporan sementara per <span id="asof">23 November 2026</span>.</p>
   </header>
 
   <div class="summary">
@@ -119,18 +120,18 @@ ul { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap
     <div class="stats">
       <div class="stat"><span>Pengeluaran (ditalangi)</span><span class="num" id="tot-keluar">Rp0</span></div>
       <div class="stat"><span>Talangan belum tertutup</span><span class="num" id="tot-belum">Rp0</span></div>
-      <div class="stat"><span>Target dana</span><span class="num" id="target">Rp30.600.000</span></div>
+      <div class="stat"><span>Target dana</span><span class="num" id="target">Rp34.125.000</span></div>
     </div>
     <div>
       <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bar"><i id="bar-fill" style="width:0%"></i></div>
       <div class="bar-meta" style="margin-top:8px">
         <span id="pct">0% dari target</span>
-        <span class="num" id="kurang">Kekurangan Rp30.600.000</span>
+        <span class="num" id="kurang">Kekurangan Rp34.125.000</span>
       </div>
     </div>
     <div class="talangan">
       <b>Keterangan talangan</b>
-      <p class="sub" style="color:inherit">Karena kebutuhan yang mendesak (Dauroh November), 2 unit AC dan material instalasinya dibeli lebih dahulu dengan talangan dari dana simpanan untuk pembangunan pondok. Infaq yang terkumpul akan dipakai untuk mengembalikan talangan tersebut dan melanjutkan pengadaan kipas angin.</p>
+      <p class="sub" style="color:inherit">Karena kebutuhan yang mendesak (Dauroh November), servis semua AC pondok dan pemasangan 2 unit AC dikerjakan lebih dahulu dengan talangan dari dana simpanan untuk pembangunan pondok. Infaq yang terkumpul akan dipakai untuk mengembalikan talangan tersebut dan melanjutkan pengadaan yang belum terlaksana.</p>
       <div class="row"><span>Total talangan terpakai</span><span class="num" id="t-total">Rp0</span></div>
       <div class="row"><span>Infaq terkumpul</span><span class="num" id="t-infaq">Rp0</span></div>
       <div class="row strong"><span>Talangan belum tertutup</span><span class="num" id="t-belum">Rp0</span></div>
@@ -157,17 +158,17 @@ ul { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap
         <tfoot><tr><td colspan="3">Total pengeluaran (ditalangi)</td><td class="r" id="keluar-total">Rp0</td></tr></tfoot>
       </table>
     </div>
-    <p class="sub">Biaya jasa pemasangan AC belum termasuk dan akan dilaporkan setelah dibayarkan. Seluruh pengeluaran di atas dibayar dari dana simpanan untuk pembangunan pondok, bukan dari infaq donatur.</p>
+    <p class="sub">Seluruh pengeluaran di atas dibayar dari dana simpanan untuk pembangunan pondok, bukan dari infaq donatur. Pengeluaran berikutnya akan dicatat di sini setelah dibayarkan.</p>
   </section>
 
   <section>
-    <h2>Infaq Berupa Barang (Kipas Angin)</h2>
-    <p class="sub">Infaq barang dicatat terpisah dari infaq uang. Karena 2 unit AC sudah terbeli, infaq barang kini dibutuhkan untuk kipas angin KDK. Kebutuhan pengadaan berkurang sesuai unit yang diterima dan diperiksa Yayasan.</p>
+    <h2>Infaq Berupa Barang (AC atau Kipas Angin)</h2>
+    <p class="sub">Infaq barang dicatat terpisah dari infaq uang. Kebutuhan pengadaan berkurang sesuai unit yang diterima dan diperiksa Yayasan. Sebelum menyumbangkan unit AC maupun kipas angin, mohon hubungi Humas, Bapak Marzuki (0855-7023-450), untuk informasi dan konfirmasi.</p>
     <div class="table-scroll">
       <table>
         <thead><tr><th>No.</th><th>Tanggal</th><th>Donatur</th><th>Barang</th></tr></thead>
         <tbody id="barang-body"></tbody>
-        <tfoot><tr><td colspan="3">Unit diterima</td><td id="barang-total">Kipas 0 dari 12 unit</td></tr></tfoot>
+        <tfoot><tr><td colspan="3">Unit diterima</td><td id="barang-total">AC 0 dari 2 unit, kipas 0 dari 12 unit</td></tr></tfoot>
       </table>
     </div>
   </section>
@@ -175,7 +176,7 @@ ul { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap
   <section>
     <h2>Status Pengadaan</h2>
     <div class="phases" id="phases"></div>
-    <p class="sub">Pengadaan kipas angin dilakukan bertahap sesuai dana yang terkumpul dan diupayakan selesai sebelum Ramadhan. Pembagian 6 kipas per bulan adalah rencana awal dan dapat disesuaikan.</p>
+    <p class="sub">Pengadaan dilakukan bertahap sesuai dana yang terkumpul dan diupayakan selesai sebelum Ramadhan.</p>
   </section>
 
   <section>
@@ -184,11 +185,11 @@ ul { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap
       <table>
         <thead><tr><th>Uraian</th><th class="r">Volume</th><th class="r">Anggaran</th><th class="r">Realisasi</th></tr></thead>
         <tbody id="rab-body"></tbody>
-        <tfoot><tr><td colspan="2">Total</td><td class="r" id="rab-total">Rp30.600.000</td><td class="r" id="rab-real">Rp0</td></tr></tfoot>
+        <tfoot><tr><td colspan="2">Total</td><td class="r" id="rab-total">Rp34.125.000</td><td class="r" id="rab-real">Rp0</td></tr></tfoot>
       </table>
     </div>
-    <p class="sub" id="hemat-note"></p>
-    <p class="sub">Harga kipas angin berasal dari perkiraan bagian Sarana dan Prasarana berdasarkan informasi online. Kipas angin bermerek KDK; tipe akhir ditetapkan Yayasan berdasarkan penawaran resmi.</p>
+    <p class="sub" id="real-note"></p>
+    <p class="sub">Harga AC Rp8.000.000 per unit adalah estimasi untuk unit saja, dan harga kipas angin berasal dari perkiraan bagian Sarana dan Prasarana berdasarkan informasi online. AC bermerek Panasonic dan kipas angin bermerek KDK; tipe akhir ditetapkan Yayasan berdasarkan penawaran resmi.</p>
   </section>
 
   <section>
@@ -216,17 +217,19 @@ ul { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap
       <div class="acc-row"><span>Atas nama</span><span>Yayasan Dzu Nuuroin</span></div>
       <div class="acc-no" id="rek">6170997202</div>
       <button type="button" id="copy">Salin nomor rekening</button>
-      <p class="sub" id="copy-note" aria-live="polite">Konfirmasi infaq: Saiful Islam, 0822-5781-0701</p>
+      <p class="sub" id="copy-note" aria-live="polite"></p>
+      <div class="acc-row acc-sep"><span>Konfirmasi infaq uang</span><span>Saiful Islam, 0822-5781-0701</span></div>
+      <div class="acc-row"><span>Info infaq AC / kipas</span><span>Bapak Marzuki (Humas), 0855-7023-450</span></div>
     </div>
-    <p class="sub">Infaq sesuai kemampuan, berapa pun nilainya, sangat berarti. Infaq kipas angin KDK langsung dapat diterima setelah dikonsultasikan dengan Yayasan agar sesuai spesifikasi.</p>
+    <p class="sub">Infaq sesuai kemampuan, berapa pun nilainya, sangat berarti. Infaq AC Panasonic 2 PK atau kipas angin KDK langsung dapat diterima setelah dikonsultasikan dengan Humas dan Yayasan agar sesuai spesifikasi.</p>
   </section>
 
   <section>
     <h2>Catatan</h2>
     <ul>
       <li>Laporan ini bersifat sementara dan akan diperbarui seiring masuknya infaq dan realisasi pengadaan.</li>
-      <li>2 unit AC dan material instalasinya sudah dibeli dengan talangan dari dana simpanan untuk pembangunan pondok. Dana tersebut akan dikembalikan dari infaq yang terkumpul dan dicatat terpisah.</li>
-      <li>Realisasi pembelian AC dan material lebih hemat dibanding anggaran. Penyesuaian target dana akan diumumkan setelah seluruh realisasi, termasuk jasa pemasangan, tercatat.</li>
+      <li>Servis semua AC pondok (Rp2.700.000) dan pemasangan 2 unit AC termasuk material (Rp2.375.000) sudah dikerjakan dan dibayar dengan talangan dari dana simpanan untuk pembangunan pondok. Dana tersebut akan dikembalikan dari infaq yang terkumpul dan dicatat terpisah.</li>
+      <li>Harga merupakan estimasi dan akan dikonfirmasi melalui penawaran resmi dealer atau distributor. Apabila penawaran berbeda, target dana disesuaikan.</li>
       <li>Anggaran belum termasuk pembongkaran AC lama, perubahan instalasi listrik, pemasangan kipas angin, dan pekerjaan di luar pemasangan standar.</li>
       <li>Jika dana melebihi kebutuhan, kelebihannya dipakai untuk kebutuhan sarana pondok lainnya dan dilaporkan kepada donatur.</li>
     </ul>
@@ -236,8 +239,8 @@ ul { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap
 </div>
 
 <script>
-/* Catatan kas: tambahkan baris ke daftar di bawah, lalu publikasikan ulang. */
-var TARGET = 30600000;
+/* Catatan kas: tambahkan baris ke daftar di bawah, lalu unggah ulang ke Netlify. */
+var TARGET = 34125000;
 var AS_OF = "23 November 2026";
 // { tanggal: "7 Nov 2026", donatur: "Hamba Allah", jumlah: 500000 }
 var DANA_MASUK = [
@@ -245,20 +248,23 @@ var DANA_MASUK = [
 ];
 // Pengeluaran yang dibayar dari talangan dana simpanan pembangunan pondok.
 var PENGELUARAN = [
-  { tanggal: "s.d. 23 Nov 2026", uraian: "Pengadaan AC Panasonic 2 PK, 2 unit", sumber: "Ditalangi dana simpanan pembangunan pondok", jumlah: 14440000 },
-  { tanggal: "s.d. 23 Nov 2026", uraian: "Bahan material instalasi AC", sumber: "Ditalangi dana simpanan pembangunan pondok", jumlah: 1272000 }
+  { tanggal: "s.d. 23 Nov 2026", uraian: "Servis semua AC pondok", sumber: "Ditalangi dana simpanan pembangunan pondok", jumlah: 2700000 },
+  { tanggal: "s.d. 23 Nov 2026", uraian: "Pemasangan 2 unit AC (sudah termasuk material)", sumber: "Ditalangi dana simpanan pembangunan pondok", jumlah: 2375000 }
 ];
-// { tanggal: "25 Nov 2026", donatur: "Hamba Allah", jenis: "Kipas", unit: 1 }
+// jenis: "AC" atau "Kipas"
+// { tanggal: "25 Nov 2026", donatur: "Hamba Allah", jenis: "AC", unit: 1 }
 var INFAQ_BARANG = [];
+var UNIT_AC = 2;
 var UNIT_KIPAS = 12;
 // real: angka realisasi, atau null bila belum ada; ketKosong: teks bila belum ada realisasi
 var RAB = [
-  { uraian: "AC Panasonic 2 PK", volume: "2 unit", anggaran: 16000000, real: 14440000 },
-  { uraian: "Jasa pemasangan AC", volume: "2 unit", anggaran: 1400000, real: null, ketKosong: "Belum dibayar" },
-  { uraian: "Material instalasi AC (selang freon, kabel, isolasi)", volume: "2 unit", anggaran: 2000000, real: 1272000 },
+  { uraian: "AC Panasonic 2 PK", volume: "2 unit", anggaran: 16000000, real: null, ketKosong: "Belum dibeli" },
+  { uraian: "Servis semua AC pondok", volume: "1 paket", anggaran: 2700000, real: 2700000 },
+  { uraian: "Pemasangan 2 unit AC (termasuk material)", volume: "1 paket", anggaran: 2375000, real: 2375000 },
+  { uraian: "Alat pencuci AC", volume: "1 unit", anggaran: 1550000, real: null, ketKosong: "Belum dibeli" },
   { uraian: "Kipas angin KDK ceiling fan", volume: "4 unit", anggaran: 2960000, real: null, ketKosong: "Belum dibeli" },
   { uraian: "Kipas angin KDK wall fan", volume: "8 unit", anggaran: 5440000, real: null, ketKosong: "Belum dibeli" },
-  { uraian: "Cadangan biaya tak terduga (sekitar 10%)", volume: "1 paket", anggaran: 2800000, real: null, ketKosong: "-" }
+  { uraian: "Cadangan biaya tak terduga (sekitar 10%)", volume: "1 paket", anggaran: 3100000, real: null, ketKosong: "-" }
 ];
 
 function rp(n) { return "Rp" + Math.round(n).toLocaleString("id-ID"); }
@@ -279,6 +285,7 @@ var masuk = sum(DANA_MASUK, "jumlah");
 var keluar = sum(PENGELUARAN, "jumlah");
 var belum = Math.max(0, keluar - masuk);
 var pct = Math.min(100, Math.round(masuk / TARGET * 100));
+var acDiterima = sum(INFAQ_BARANG.filter(function (x) { return x.jenis === "AC"; }), "unit");
 var kipasDiterima = sum(INFAQ_BARANG.filter(function (x) { return x.jenis !== "AC"; }), "unit");
 
 el("asof").textContent = AS_OF;
@@ -295,7 +302,7 @@ el("t-infaq").textContent = "- " + rp(masuk);
 el("t-belum").textContent = rp(belum);
 el("masuk-total").textContent = rp(masuk);
 el("keluar-total").textContent = rp(keluar);
-el("barang-total").textContent = "Kipas " + kipasDiterima + " dari " + UNIT_KIPAS + " unit";
+el("barang-total").textContent = "AC " + acDiterima + " dari " + UNIT_AC + " unit, kipas " + kipasDiterima + " dari " + UNIT_KIPAS + " unit";
 
 fillTable("masuk-body", DANA_MASUK, [
   { f: function (r) { return esc(r.tanggal); } },
@@ -312,12 +319,14 @@ fillTable("keluar-body", PENGELUARAN, [
 fillTable("barang-body", INFAQ_BARANG, [
   { f: function (r) { return esc(r.tanggal); } },
   { f: function (r) { return esc(r.donatur); } },
-  { f: function (r) { return r.unit + " unit kipas angin"; } }
-], "Belum ada kipas angin yang diterima.");
+  { f: function (r) { return r.unit + (r.jenis === "AC" ? " unit AC" : " unit kipas angin"); } }
+], "Belum ada AC atau kipas angin yang diterima.");
 
 var phases = [
-  { nama: "AC Panasonic 2 PK", info: "2 unit untuk Masjid Lantai 1 dan 2", ok: true, status: "Sudah dibeli (talangan)" },
-  { nama: "Jasa pasang AC", info: "Biaya belum dibayarkan", ok: false, status: "Belum dibayar" },
+  { nama: "Servis semua AC pondok", info: "Sudah dikerjakan", ok: true, status: "Selesai (talangan)" },
+  { nama: "Pemasangan 2 unit AC", info: "Masjid Pondok Lantai 1 dan 2, termasuk material", ok: true, status: "Selesai (talangan)" },
+  { nama: "AC Panasonic 2 PK", info: "2 unit untuk Masjid Lantai 1 dan 2", ok: false, status: "Menunggu dana" },
+  { nama: "Alat pencuci AC", info: "1 unit", ok: false, status: "Menunggu dana" },
   { nama: "Kipas angin KDK", info: "12 unit (4 ceiling fan, 8 wall fan)", ok: false, status: "Menunggu dana" }
 ];
 el("phases").innerHTML = phases.map(function (p) {
@@ -334,9 +343,7 @@ el("rab-body").innerHTML = RAB.map(function (r) {
 }).join("");
 el("rab-total").textContent = rp(totAnggaran);
 el("rab-real").textContent = rp(totReal);
-
-var hemat = RAB.filter(function (r) { return r.real !== null; }).reduce(function (a, r) { return a + (r.anggaran - r.real); }, 0);
-el("hemat-note").textContent = "Realisasi AC dan material instalasi sementara lebih hemat " + rp(hemat) + " dibanding anggaran. Jasa pemasangan belum termasuk dalam realisasi.";
+el("real-note").textContent = "Realisasi sementara " + rp(totReal) + " (servis AC dan pemasangan 2 unit AC). Anggaran yang belum terealisasi " + rp(totAnggaran - totReal) + ".";
 
 el("copy").addEventListener("click", function () {
   var note = el("copy-note");
